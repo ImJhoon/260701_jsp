@@ -17,6 +17,11 @@ public class ElServlet extends HttpServlet {
         req.setAttribute("data", new Data(
                 "닥스훈트", 7, true
         ));
+
+        req.setAttribute("data2", new Data2(
+                "포메라니안", 3, true
+        ));
+
         HttpSession session = req.getSession();
         session.setAttribute("name", "고양이");
 

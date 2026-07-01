@@ -25,5 +25,8 @@
 <p>
   ${data.value1}는 다리가 짧습니다.
 </p>
+<p>
+  ${data2.value1}는 귀엽습니다.
+</p>
 </body>
 </html>
